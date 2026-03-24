@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<script>
+		(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+		ga('create', 'code_here', 'auto');
+		ga('send', 'pageview');
+	</script>
+    <title>Webaraza marketing - Your one Stop print Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Download the best Creative Portfolio HTML Template in 2025" />
+    <meta name="author" content="ClaPat Studio">
+    <meta charset="UTF-8" />    
+    <link rel="icon" type="image/ico" href="favicon.ico" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="css/all.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400..900&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+    @font-face { font-family: 'Bahnschrift'; src: local('Bahnschrift'), local('bahnschrift'); }
+    .pv-section { width:100%; background:#c8c8c8; padding:60px 40px 70px; box-sizing:border-box; border-top:1px solid rgba(0,0,0,0.08); }
+    .pv-row-wrapper { width:100%; display:flex; flex-direction:row; align-items:stretch; gap:0; box-sizing:border-box; padding:55px 0 70px; background:#c8c8c8; border-top:1px solid rgba(0,0,0,0.08); }
+    .pv-section--inline { flex:1 1 0; min-width:0; background:transparent; border-top:none; box-sizing:border-box; padding:0 20px; }
+    .pv-section--inline:first-child { padding-left:28px; }
+    .pv-section--inline:last-child  { padding-right:28px; }
+    .pv-section--inline + .pv-section--inline { border-left:1px solid rgba(0,0,0,0.12); }
+    @media (max-width:960px) {
+        .pv-row-wrapper { flex-direction:column; padding:40px 20px 50px; gap:40px; }
+        .pv-section--inline { padding:0 !important; }
+        .pv-section--inline + .pv-section--inline { border-left:none; border-top:1px solid rgba(0,0,0,0.12); padding-top:40px !important; }
+    }
+    .pv-section-title { text-align:center; font-family:'Bahnschrift','Franklin Gothic Medium','Arial Narrow',Arial,sans-serif; font-size:clamp(0.9rem,1.4vw,1.6rem); letter-spacing:0.1em; color:#0c0c0c; text-transform:uppercase; margin:0 0 24px 0; white-space:nowrap; }
+    .pv-section-title span { display:inline-block; border-bottom:3px solid #fa821d; padding-bottom:6px; }
+    .pv-viewer { max-width:100%; margin:0 auto; background:transparent; }
+    .pv-main-img-wrap { width:100%; background:#d8d8d8; border-radius:6px 6px 0 0; overflow:hidden; position:relative; }
+    .pv-main-img { width:100%; aspect-ratio:16/11; object-fit:contain; display:block; padding:28px 36px; box-sizing:border-box; transition:opacity 0.25s ease; }
+    .pv-main-img.fade { opacity:0; }
+    .pv-desc-bar { background:#c0c0c0; padding:14px 18px; display:flex; align-items:flex-start; gap:14px; min-height:70px; }
+    .pv-desc-text { font-family:'Bahnschrift','Franklin Gothic Medium','Arial Narrow',Arial,sans-serif; font-size:clamp(0.72rem,0.9vw,0.95rem); color:#444; line-height:1.55; flex:1; }
+    .pv-thumb-row { display:flex; align-items:center; background:#bebebe; border-radius:0 0 6px 6px; padding:12px 8px; gap:6px; }
+    .pv-thumb-btn { flex:0 0 32px; width:32px; height:32px; min-width:32px; border-radius:50%; background:rgba(150,150,150,0.55); border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:1.2rem; color:#1a1a1a; transition:background 0.2s,transform 0.2s; flex-shrink:0; }
+    .pv-thumb-btn:hover { background:#fa821d; color:#fff; transform:scale(1.05); }
+    .pv-thumb-btn:disabled { opacity:0.3; cursor:default; transform:none; }
+    .pv-thumb-track-container { overflow:hidden; flex:1; min-width:0; }
+    .pv-thumb-track { display:flex; gap:8px; transition:transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }
+    .pv-thumb { flex:0 0 calc(20% - 6px); min-width:0; aspect-ratio:1/1; object-fit:contain; background:#d4d4d4; border-radius:4px; cursor:pointer; padding:5px; box-sizing:border-box; border:2px solid transparent; transition:border-color 0.2s,transform 0.2s; }
+    .pv-thumb:hover { transform:scale(1.05); }
+    .pv-thumb.active { border-color:#fa821d; }
+    @media (max-width:900px) { .pv-section{padding:40px 20px 50px;} .pv-main-img{padding:20px 30px;} .pv-thumb{flex:0 0 calc(25% - 6px);} .pv-thumb-btn{flex:0 0 36px;width:36px;height:36px;font-size:1.1rem;} }
+    @media (max-width:540px) { .pv-thumb{flex:0 0 calc(33.33% - 6px);} .pv-thumb-btn{flex:0 0 32px;width:32px;height:32px;font-size:1rem;} }
+</style>
+</head>    
+<body class="hidden hidden-ball smooth-scroll rounded-borders hero-below-caption" data-primary-color="#fa821d">
+<main>		
+    <div class="preloader-wrap" data-centerLine="Loading">
+        <div class="percentage-wrapper">
+            <div class="percentage" id="precent">
+                <span class="number number_2"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></span>
+                <span class="number number_3"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>0</span></span>
+            </div>
+            <div class="percentage-first"><span>wait, wait..</span></div>
+            <div class="percentage-last"><span>100</span></div>
+        </div>
+    </div>
+    
+    <div class="cd-index cd-main-content">
+    <div id="clapat-page-content" class="dark-content" data-bgcolor="#c8c8c8">
+        
+        <header class="clapat-header classic-menu invert-header" data-menucolor="#0c0c0c">
+            <div class="header-gradient"></div>
+            <div id="header-container">
+                <div id="about-logo" class="hide-ball">
+                    <a class="ajax-link" data-type="page-transition" href="index.html">
+                        <img class="black-logo" src="images/webaraza.png" alt="ClaPat Logo">
+                    </a>
+                </div>
+                <nav class="clapat-nav-wrapper"> 
+                    <div class="nav-height">          
+                        <ul data-breakpoint="1025" class="flexnav">
+                            <li class="menu-timeline link"><a class="ajax-link" data-type="page-transition" href="index.html"><div class="before-span"><span data-hover="Index">Index</span></div></a></li>
+                            <li class="menu-timeline link"><a class="ajax-link active" data-type="page-transition" href="#"><div class="before-span"><span data-hover="Collection">Collection</span></div></a>
+                                <ul>
+                                    <li><a class="ajax-link" href="index-highlights.html" data-type="page-transition">Signature</a></li>
+                                    <li><a class="ajax-link" href="index-portfolio.html" data-type="page-transition">Archive</a></li>
+                                    <li><a class="ajax-link" href="index-playground.html" data-type="page-transition">Concepts</a></li>
+                                </ul>
+                            </li>
+                            <li class="menu-timeline link"><a class="ajax-link" data-type="page-transition" href="about.html"><div class="before-span"><span data-hover="Agency">Agency</span></div></a></li>
+                            <li class="menu-timeline link"><a class="ajax-link" data-type="page-transition" href="#"><div class="before-span"><span data-hover="Products">Products</span></div></a>
+                                <ul>
+                                    <li><a href="project01.html">Apparel</a></li>
+                                    <li><a href="project02.html">Safety</a></li>
+                                    <li><a href="project03.html">Print</a></li>
+                                    <li><a href="project04.html">Merchandise</a></li>
+                                    <li><a href="project05.html">Tech</a></li>
+                                    <li><a href="project06.html">Signage</a></li>
+                                    <li><a href="project07.html">Events</a></li>
+                                    <li><a href="project08.html">Fabrication</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>          
+                </nav>
+                <a class="header-button ajax-link" data-type="page-transition" href="contact.html">
+                    <div class="button-icon-link right">                        
+                        <div class="icon-wrap-scale"><div class="icon-wrap parallax-wrap"><div class="button-icon parallax-element"><i class="fa-solid fa-arrow-right"></i></div></div></div>
+                        <div class="button-text sticky right"><span data-hover="Let's Talk">Let's Talk</span></div>                        
+                    </div>
+                </a>
+                <div class="button-wrap right menu burger-lines">
+                    <div class="icon-wrap parallax-wrap"><div class="button-icon parallax-element"><div id="burger-wrapper"><div id="menu-burger"><span></span><span></span><span></span></div></div></div></div>
+                    <div class="button-text sticky right"><span data-hover="Menu">Menu</span></div> 
+                </div>
+            </div>
+        </header>
+        
+        <div id="content-scroll">
+            <div id="main">
+            
+                <div id="hero" class="has-image autoscroll">
+                    <div id="hero-styles">
+                        <div id="hero-caption" class="content-full-width parallax-scroll-caption">
+                            <div class="inner">   
+                                <h1 class="hero-title caption-timeline"><span>Apparel</span></h1>
+                                <div class="hero-subtitle caption-timeline onload-shuffle">
+                                    <div><span>Showcasing creativity</span></div> 
+                                    <div class="secondary-font"><span>Through outstanding product design</span></div>
+                                </div>
+                            </div>
+                            <div id="hero-footer">
+                                <div class="hero-footer-left">
+                                    <div class="button-wrap left scroll-down">
+                                        <div class="icon-wrap parallax-wrap"><div class="button-icon parallax-element"><i class="fa-solid fa-arrow-down"></i></div></div>
+                                        <div class="button-text sticky left"><span data-hover="Scroll to Explore">Scroll to Explore</span></div>
+                                    </div>
+                                </div>
+                                <div class="hero-footer-right"><div id="share" class="page-action-content" data-text="Share:"></div></div>
+                            </div>
+                        </div>                                                                                            
+                    </div>
+                </div>
+                <div id="hero-image-wrapper" class="change-header-color hero-pixels-cover parallax-scroll-image">
+                    <div id="hero-background-layer" class="parallax-scroll-image">
+                        <div id="hero-bg-image" style="background-image:url(new-website-images/hero-apparel-1.png)"></div>
+                    </div>
+                </div>                        
+                     
+                <div id="main-content">
+                    <div id="main-page-content">
+
+
+                        <!-- ============================================================
+                             ROW 1 — HOODIES / ROUND NECK / SWEATSHIRTS
+                        ============================================================ -->
+                        <div class="pv-row-wrapper light-section" data-bgcolor="#c8c8c8">
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Hoodie Collection</span></h2>
+                                <div class="pv-viewer" id="pv-hoodies">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-hoodies-main" src="new-website-images/h1.png" alt="Classic White Hoodie"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-hoodies-desc">Soft fleece interior with a relaxed fit. Perfect for everyday wear and custom branding.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="hoodies" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-hoodies-track">
+                                            <img class="pv-thumb active" src="new-website-images/h1.png"  data-desc="Soft fleece interior with a relaxed fit. Perfect for everyday wear and custom branding." alt="Classic White Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h2.png"  data-desc="Premium cotton-polyester blend. Great canvas for screen printing and embroidery." alt="Black Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h3.png"  data-desc="Trendy oversized silhouette with a kangaroo pocket. Ideal for streetwear collections." alt="Blue Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h4.png"  data-desc="Full-zip closure with ribbed cuffs. Versatile layering piece for any occasion." alt="Light Grey Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h5.png"  data-desc="Breathable fabric for warmer days. Slim cut with clean lines for a modern look." alt="Grey Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h6.png"  data-desc="Fashion-forward design. Perfect for athleisure and lifestyle brands." alt="Coral Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h7.png"  data-desc="Thick 400gsm fleece for maximum warmth. Excellent for corporate giveaways." alt="Green Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h8.png"  data-desc="Two-tone raglan sleeves for a sporty aesthetic. Great for team uniforms." alt="Yellow Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h9.png"  data-desc="Made from recycled materials. Sustainable option without compromising quality." alt="Orange Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h10.png" data-desc="Smart quarter-zip design perfect for corporate and sports teams." alt="Pink Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h11.png" data-desc="Extra soft fleece lining for comfort. Available in a range of custom colours." alt="Purple Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h12.png" data-desc="Functional side pockets with a clean minimalist front. Great for branding." alt="Brown Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h13.png" data-desc="Extended length silhouette with side slits. On-trend for fashion-forward brands." alt="Navy Hoodie">
+                                            <img class="pv-thumb" src="new-website-images/h14.png" data-desc="Moisture-wicking fabric for active lifestyles. Ideal for sports teams and events." alt="Beige Hoodie">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="hoodies" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Round Neck T-Shirts</span></h2>
+                                <div class="pv-viewer" id="pv-roundneck">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-roundneck-main" src="new-website-images/Round-Neck-Tshirt-1.jpg" alt="White Round Neck"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-roundneck-desc">Classic crew-neck cut in 100% combed cotton. A wardrobe essential for any brand.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="roundneck" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-roundneck-track">
+                                            <img class="pv-thumb active" src="new-website-images/Round-Neck-Tshirt-1.jpg"  data-desc="Classic crew-neck cut in 100% combed cotton. A wardrobe essential for any brand." alt="White Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-2.jpg"  data-desc="Rich black tone with a smooth finish. Ideal for bold screen-printed designs." alt="Black Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-3.jpg"  data-desc="Vibrant red colour for high-visibility event and promotional tees." alt="Red Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-4.jpg"  data-desc="Eye-catching yellow perfect for safety wear and fun promotional events." alt="Yellow Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-5.jpg"  data-desc="Bright royal blue for sports teams, clubs, and branded merchandise." alt="Blue Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-6.jpg"  data-desc="Earthy green tone, popular for outdoor events and eco-conscious brands." alt="Green Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-7.jpg"  data-desc="Bold orange for construction, sports, and high-energy brand identities." alt="Orange Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-8.jpg"  data-desc="Soft pink for lifestyle brands, charity events, and fashion-forward designs." alt="Pink Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-9.jpg"  data-desc="Rich purple ideal for creative industries and vibrant brand expressions." alt="Purple Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-10.jpg" data-desc="Heathered texture adds visual interest. Great for casual and corporate wear." alt="Grey Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-11.jpg" data-desc="Warm brown tone with a premium feel. Perfect for lifestyle and outdoor brands." alt="Brown Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-12.jpg" data-desc="Deep navy hue that pairs well with any print or embroidery style." alt="Navy Round Neck">
+                                            <img class="pv-thumb" src="new-website-images/Round-Neck-Tshirt-13.jpg" data-desc="Neutral sand tone for minimalist brands and everyday casual collections." alt="Beige Round Neck">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="roundneck" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Sweatshirt Collection</span></h2>
+                                <div class="pv-viewer" id="pv-sweatshirts">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-sweatshirts-main" src="new-website-images/s1.png" alt="White Sweatshirt"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-sweatshirts-desc">Clean white crewneck in heavy-weight fleece. A blank canvas for any artwork.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="sweatshirts" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-sweatshirts-track">
+                                            <img class="pv-thumb active" src="new-website-images/s1.png" data-desc="Clean white crewneck in heavy-weight fleece. A blank canvas for any artwork." alt="White Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s2.png" data-desc="Versatile black crewneck suitable for screen printing, embroidery, and DTG." alt="Black Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s3.png" data-desc="Bold blue fleece for sports clubs and high-energy brand identities." alt="Blue Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s4.png" data-desc="Soft light grey with a relaxed fit. A staple for corporate gifting and team wear." alt="Light Grey Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s5.png" data-desc="Classic grey melange fleece. Timeless and versatile for any brand identity." alt="Grey Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s6.png" data-desc="Deep maroon crewneck with a premium structured fit for smart-casual wear." alt="Maroon Sweatshirt">
+                                            <img class="pv-thumb" src="new-website-images/s7.png" data-desc="Earthy green crewneck ideal for outdoor, agricultural, and eco brands." alt="Green Sweatshirt">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="sweatshirts" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--/Row 1 -->
+
+
+                        <!-- ============================================================
+                             ROW 2 — SLEEVELESS PUFFER HOODIE / FULL SLEEVE HOODIE PUFFER / SLEEVELESS PUFFER JACKET
+                        ============================================================ -->
+                        <div class="pv-row-wrapper light-section" data-bgcolor="#c8c8c8">
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Sleeveless Puffer Hoodie</span></h2>
+                                <div class="pv-viewer" id="pv-cat4">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat4-main" src="new-website-images/p1.png" alt="Black Sleeveless Puffer Zip"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat4-desc">Lightweight sleeveless puffer vest with a detachable hood, full zip-up front, and zippered side pockets — a versatile, brandable layering piece for any occasion.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat4" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat4-track">
+                                            <img class="pv-thumb active" src="new-website-images/p1.png" data-desc="Lightweight sleeveless puffer with a detachable hood and zip-up front — perfect for layering and custom branding." alt="Black Sleeveless Puffer Zip">
+                                            <img class="pv-thumb" src="new-website-images/p2.png" data-desc="Sleeveless puffer vest with detachable hood and zip-up front in classic navy — ideal for corporate and team branding." alt="Navy Sleeveless Puffer Zip">
+                                            <img class="pv-thumb" src="new-website-images/p3.png" data-desc="Rich maroon sleeveless puffer with hooded zip closure — a bold choice for clubs, events, and branded outerwear." alt="Maroon Sleeveless Puffer Zip">
+                                            <img class="pv-thumb" src="new-website-images/p4.png" data-desc="Earthy green sleeveless puffer vest with detachable hood — great for outdoor, agricultural, and eco-conscious brands." alt="Green Sleeveless Puffer Zip">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat4" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Full Sleeve Hoodie Puffer</span></h2>
+                                <div class="pv-viewer" id="pv-cat5">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat5-main" src="new-website-images/pj1.png" alt="Green Full Sleeve Hoodie Puffer"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat5-desc">Lightweight hooded puffer jacket with full sleeves, zip-up front, and a slim quilted finish — a sleek, brandable outerwear essential for any team or occasion.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat5" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat5-track">
+                                            <img class="pv-thumb active" src="new-website-images/pj1.png" data-desc="Earthy olive-green puffer jacket perfect for outdoor industries, adventure brands, and eco-conscious corporate gifting." alt="Green Full Sleeve Hoodie Puffer">
+                                            <img class="pv-thumb" src="new-website-images/pj2.png" data-desc="Sharp and professional navy puffer ideal for corporate teams, schools, and organisations seeking a polished branded look." alt="Navy Full Sleeve Hoodie Puffer">
+                                            <img class="pv-thumb" src="new-website-images/pj3.png" data-desc="Deep maroon hooded puffer that makes a bold statement — great for sports clubs, events, and standout brand identities." alt="Maroon Full Sleeve Hoodie Puffer">
+                                            <img class="pv-thumb" src="new-website-images/pj4.png" data-desc="A classic all-purpose black puffer that pairs with everything — the go-to choice for security wear, corporate gifting, and everyday branded outerwear." alt="Black Full Sleeve Hoodie Puffer">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat5" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Sleeveless Puffer Jacket</span></h2>
+                                <div class="pv-viewer" id="pv-cat6">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat6-main" src="new-website-images/j1.png" alt="Black Sleeveless Puffer"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat6-desc">Lightweight sleeveless puffer vest with a high zip-up collar and zippered side pockets — a practical, brandable core-warmer for any team or industry.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat6" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat6-track">
+                                            <img class="pv-thumb active" src="new-website-images/j1.png" data-desc="A sleek, no-nonsense black vest that works with any uniform or outfit — the ultimate choice for corporate gifting, security wear, and everyday branded outerwear." alt="Black Sleeveless Puffer">
+                                            <img class="pv-thumb" src="new-website-images/j2.png" data-desc="Smart and versatile navy vest ideal for corporate environments, schools, and professional teams wanting a clean, branded finish." alt="Navy Sleeveless Puffer">
+                                            <img class="pv-thumb" src="new-website-images/j3.png" data-desc="A rich maroon vest that adds depth and character — perfect for sports clubs, hospitality staff, and bold brand expressions." alt="Maroon Sleeveless Puffer">
+                                            <img class="pv-thumb" src="new-website-images/j4.png" data-desc="Rugged olive-green vest suited for outdoor industries, field teams, and eco-conscious brands that mean business." alt="Green Sleeveless Puffer">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat6" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--/Row 2 -->
+
+
+                        <!-- ============================================================
+                             ROW 3 — FULL SLEEVE PUFFER JACKET / DUST COATS / OVERALLS
+                        ============================================================ -->
+                        <div class="pv-row-wrapper light-section" data-bgcolor="#c8c8c8">
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Full Sleeve Puffer Jacket</span></h2>
+                                <div class="pv-viewer" id="pv-cat7">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat7-main" src="new-website-images/sp1.png" alt="Black Full Sleeve Puffer Jacket"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat7-desc">Lightweight full-sleeve puffer jacket with a high zip-up collar and slim quilted finish — a sharp, brandable outerwear essential for any team or occasion.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat7" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat7-track">
+                                            <img class="pv-thumb active" src="new-website-images/sp1.png" data-desc="A sharp, all-purpose black puffer that pairs effortlessly with any outfit — the ultimate go-to for corporate gifting, security wear, and premium branded outerwear." alt="Black Full Sleeve Puffer Jacket">
+                                            <img class="pv-thumb" src="new-website-images/sp2.png" data-desc="Clean and professional navy puffer ideal for corporate environments, schools, and organisations looking for a polished, coordinated branded look." alt="Navy Full Sleeve Puffer Jacket">
+                                            <img class="pv-thumb" src="new-website-images/sp3.png" data-desc="A bold, rich maroon puffer that commands attention — perfect for sports clubs, hospitality teams, and brands that want to make a strong impression." alt="Maroon Full Sleeve Puffer Jacket">
+                                            <img class="pv-thumb" src="new-website-images/sp4.png" data-desc="Earthy olive-green puffer built for the outdoors — well-suited for field teams, agricultural industries, and eco-conscious brand collections." alt="Green Full Sleeve Puffer Jacket">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat7" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Dust Coats</span></h2>
+                                <div class="pv-viewer" id="pv-cat8">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat8-main" src="new-website-images/d1.png" alt="White Dust Coat"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat8-desc">Durable long-length dust coat with a lapel collar, button-up front, chest pocket, and twin patch pockets — a practical, brandable workwear essential for any professional environment.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat8" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat8-track">
+                                            <img class="pv-thumb active" src="new-website-images/d1.png" data-desc="The classic choice for medical, laboratory, and clinical environments — clean, professional, and ideal for embroidered logos and name badges." alt="White Dust Coat">
+                                            <img class="pv-thumb" src="new-website-images/d2.png" data-desc="Smart and authoritative navy for corporate, technical, and industrial teams seeking a sharp, professional branded uniform." alt="Navy Dust Coat">
+                                            <img class="pv-thumb" src="new-website-images/d3.png" data-desc="High-visibility yellow for warehouses, construction sites, and safety-conscious work environments where being seen matters." alt="Yellow Dust Coat">
+                                            <img class="pv-thumb" src="new-website-images/d4.png" data-desc="Practical earthy green suited for agricultural, horticultural, veterinary, and outdoor work environments." alt="Green Dust Coat">
+                                            <img class="pv-thumb" src="new-website-images/d5.png" data-desc="Bold and distinctive red for hospitality, retail, and brand-forward teams that want their staff to stand out on the floor." alt="Red Dust Coat">
+                                            <img class="pv-thumb" src="new-website-images/d6.png" data-desc="Sleek and versatile black that hides wear and pairs with any uniform — perfect for automotive, catering, and industrial workwear." alt="Black Dust Coat">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat8" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Overalls</span></h2>
+                                <div class="pv-viewer" id="pv-cat9">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat9-main" src="new-website-images/o1.png" alt="White Overall"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat9-desc">Durable full-body overall with a spread collar, full-length zip front, chest flap pocket, and side pockets — a tough, brandable workwear essential built for demanding environments.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat9" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat9-track">
+                                            <img class="pv-thumb active" src="new-website-images/o1.png" data-desc="The go-to choice for food processing, pharmaceutical, and cleanroom environments where hygiene and cleanliness are paramount." alt="White Overall">
+                                            <img class="pv-thumb" src="new-website-images/o2.png" data-desc="A smart, hardworking navy overall for engineering, maintenance, and corporate industrial teams that need a professional, uniform look." alt="Navy Overall">
+                                            <img class="pv-thumb" src="new-website-images/o3.png" data-desc="High-visibility yellow for construction sites, roadworks, and any safety-critical environment where maximum visibility is essential." alt="Yellow Overall">
+                                            <img class="pv-thumb" src="new-website-images/o4.png" data-desc="Rugged earthy green for agricultural, landscaping, and outdoor fieldwork where durability and practicality come first." alt="Green Overall">
+                                            <img class="pv-thumb" src="new-website-images/o5.png" data-desc="Bold and striking red for automotive, manufacturing, and workshop teams that want a strong, identifiable branded uniform presence." alt="Red Overall">
+                                            <img class="pv-thumb" src="new-website-images/o6.png" data-desc="Heavy-duty black that conceals grime and wear — the top choice for mechanics, welders, and industrial technicians across all sectors." alt="Black Overall">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat9" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--/Row 3 -->
+
+
+                        <!-- ============================================================
+                             ROW 4 — CAT10 / CAT11 / CAT12  (placeholders — edit freely)
+                        ============================================================ -->
+                        <div class="pv-row-wrapper light-section" data-bgcolor="#c8c8c8">
+
+                            <!-- ── COLUMN 10 ── -->
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Aprons</span></h2>
+                                <div class="pv-viewer" id="pv-cat10">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat10-main" src="new-website-images/a1.png" alt="Category 10 Item 1"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat10-desc">Durable full-bib and half-waist apron set with adjustable neck strap and front patch pockets — a practical, highly brandable workwear essential for any hospitality or food service environment.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat10" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat10-track">
+                                            <img class="pv-thumb active" src="new-website-images/a1.png" data-desc=" Clean and classic white for kitchens, bakeries, and clinical food environments where a hygienic, professional appearance is essential." alt="Category 10 Item 1">
+                                            <img class="pv-thumb" src="new-website-images/a2.png" data-desc="Warm earthy brown perfect for coffee shops, baristas, delis, and artisan food brands that want a natural, premium feel." alt="Category 10 Item 2">
+                                            <img class="pv-thumb" src="new-website-images/a3.png" data-desc=" Sleek and practical black that hides stains effortlessly — the go-to choice for restaurants, bars, and hospitality teams worldwide." alt="Category 10 Item 3">
+                                            <img class="pv-thumb" src="new-website-images/a4.png" data-desc="Smart and professional navy for corporate catering, hotel staff, and food service teams that want a sharp, coordinated look." alt="Category 10 Item 4">
+                                            <img class="pv-thumb" src="new-website-images/a5.png" data-desc="Bright and cheerful yellow ideal for outdoor catering, events, market stalls, and high-energy brand activations." alt="Category 10 Item 5">
+                                            <img class="pv-thumb" src="new-website-images/a6.png" data-desc="Fresh earthy green suited for farm-to-table restaurants, garden cafes, and eco-conscious food and lifestyle brands." alt="Category 10 Item 5">
+                                            <img class="pv-thumb" src="new-website-images/a7.png" data-desc="Bold and eye-catching red for fast food, retail counters, and brand-forward hospitality teams that demand visibility and energy." alt="Category 10 Item 5">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat10" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/Column 10 -->
+
+                            <!-- ── COLUMN 11 ── -->
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Polo T-Shirts</span></h2>
+                                <div class="pv-viewer" id="pv-cat11">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat11-main" src="new-website-images/po1.png" alt="Category 11 Item 1"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat11-desc">Classic short-sleeve polo in smooth piqué knit with a ribbed collar and three-button placket — a timeless, highly brandable uniform essential for any industry or occasion.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat11" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat11-track">
+                                            <img class="pv-thumb active" src="new-website-images/po1.png" data-desc=" Crisp and clean white that pairs with everything — the go-to choice for medical, hospitality, and corporate uniform programmes." alt="Category 11 Item 1">
+                                            <img class="pv-thumb" src="new-website-images/po2.png" data-desc="Sleek and authoritative black for security, retail, and professional teams that want a sharp, no-fuss branded uniform." alt="Category 11 Item 2">
+                                            <img class="pv-thumb" src="new-website-images/po3.png" data-desc=" Bright royal blue ideal for sports teams, schools, and corporate identities that demand confidence and visibility." alt="Category 11 Item 3">
+                                            <img class="pv-thumb" src="new-website-images/po4.png" data-desc="Light grey melange for a smart-casual look — popular for tech companies, schools, and everyday corporate wear." alt="Category 11 Item 4">
+                                            <img class="pv-thumb" src="new-website-images/po5.png" data-desc=" A sophisticated charcoal tone that works across industries — from corporate offices to security and facilities teams." alt="Category 11 Item 5">
+                                            <img class="pv-thumb" src="new-website-images/po6.png" data-desc="Bold and energetic red for retail, promotions, hospitality staff, and brands that want their team to stand out." alt="Category 11 Item 6">
+                                            <img class="pv-thumb" src="new-website-images/po7.png" data-desc=" Fresh earthy green suited for agricultural, environmental, and outdoor industry uniforms and branded merchandise." alt="Category 11 Item 7">
+                                            <img class="pv-thumb" src="new-website-images/po8.png" data-desc=" Eye-catching yellow for high-visibility environments, events, and brand activations that need maximum presence." alt="Category 11 Item 8">
+                                            <img class="pv-thumb" src="new-website-images/po9.png" data-desc="Vibrant and energetic orange perfect for construction, logistics, and high-energy brand identities." alt="Category 11 Item 2">
+                                            <img class="pv-thumb" src="new-website-images/po10.png" data-desc="Soft and stylish pink for lifestyle brands, charity events, wellness teams, and fashion-forward corporate gifting." alt="Category 11 Item 3">
+                                            <img class="pv-thumb" src="new-website-images/po11.png" data-desc="Rich and distinctive purple for creative industries, beauty brands, and organisations that want to make a bold impression." alt="Category 11 Item 4">
+                                            <img class="pv-thumb" src="new-website-images/po12.png" data-desc=" Warm earthy brown suited for hospitality, coffee brands, outdoor companies, and premium lifestyle uniforms." alt="Category 11 Item 5">
+                                            <img class="pv-thumb" src="new-website-images/po13.png" data-desc="Smart and professional navy — the most versatile corporate colour, ideal for any industry from banking to education." alt="Category 11 Item 6">
+                                            <img class="pv-thumb" src="new-website-images/po14.png" data-desc=" Understated and elegant beige for premium lifestyle brands, boutique hospitality, and minimalist corporate wear." alt="Category 11 Item 6">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat11" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/Column 11 -->
+
+                            <!-- ── COLUMN 12 ── -->
+                            <div class="pv-section--inline">
+                                <h2 class="pv-section-title"><span>Category 12 Name</span></h2>
+                                <div class="pv-viewer" id="pv-cat12">
+                                    <div class="pv-main-img-wrap"><img class="pv-main-img" id="pv-cat12-main" src="new-website-images/cat12-1.png" alt="Category 12 Item 1"></div>
+                                    <div class="pv-desc-bar"><span class="pv-desc-text" id="pv-cat12-desc">Replace this with your product description for item 1.</span></div>
+                                    <div class="pv-thumb-row">
+                                        <button class="pv-thumb-btn" data-pv="cat12" data-dir="prev" aria-label="Previous">&#8249;</button>
+                                        <div class="pv-thumb-track-container"><div class="pv-thumb-track" id="pv-cat12-track">
+                                            <img class="pv-thumb active" src="new-website-images/cat12-1.png" data-desc="Replace this with your product description for item 1." alt="Category 12 Item 1">
+                                            <img class="pv-thumb" src="new-website-images/cat12-2.png" data-desc="Replace this with your product description for item 2." alt="Category 12 Item 2">
+                                            <img class="pv-thumb" src="new-website-images/cat12-3.png" data-desc="Replace this with your product description for item 3." alt="Category 12 Item 3">
+                                            <img class="pv-thumb" src="new-website-images/cat12-4.png" data-desc="Replace this with your product description for item 4." alt="Category 12 Item 4">
+                                            <img class="pv-thumb" src="new-website-images/cat12-5.png" data-desc="Replace this with your product description for item 5." alt="Category 12 Item 5">
+                                            <img class="pv-thumb" src="new-website-images/cat12-6.png" data-desc="Replace this with your product description for item 6." alt="Category 12 Item 6">
+                                            <img class="pv-thumb" src="new-website-images/cat12-7.png" data-desc="Replace this with your product description for item 7." alt="Category 12 Item 7">
+                                            <img class="pv-thumb" src="new-website-images/cat12-8.png" data-desc="Replace this with your product description for item 8." alt="Category 12 Item 8">
+                                        </div></div>
+                                        <button class="pv-thumb-btn" data-pv="cat12" data-dir="next" aria-label="Next">&#8250;</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/Column 12 -->
+
+                        </div>
+                        <!--/Row 4 -->
+
+
+                        <!-- Full width image -->
+                        <div class="content-row full light-section disable-header-gradient change-header-color" data-bgcolor="#c8c8c8">
+                            <figure class="has-parallax"><img src="new-website-images/apparel.png " alt="Image Title"></figure>
+                        </div> 
+                        
+                        <div class="content-row small row_padding_top row_padding_bottom light-section text-align-center" data-bgcolor="#c8c8c8">
+                            <div class="pinned-lists-wrapper scale-mode" data-duration="3x">
+                                <p class="has-shuffle-onscroll">Best Features</p>                               
+                                <ul class="pinned-lists">
+                                    <li>Soft</li><li>Warm</li><li>Cozy</li><li>Classic</li><li>Staple</li>
+                                </ul>
+                            </div>
+                        </div> 
+                        
+                        <div class="content-row full light-section" data-bgcolor="#c8c8c8">
+                            <div class="clapat-slider-wrapper content-slider small-looped-carousel has-animation autocenter light-cursor">
+                                <div class="clapat-slider">
+                                    <div class="clapat-slider-viewport">
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/h14.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/Round-Neck-Tshirt-3.jpg" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/s4.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/p2.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/pj4.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/j1.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/sp2.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/d6.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/o4.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/a7.png" alt="Image Title"></div></div>
+                                        <div class="clapat-slide"><div class="slide-img"><img src="new-website-images/po11.png" alt="Image Title"></div></div>
+                                    </div>
+                                </div>
+                                <div class="clapat-controls">
+                                    <div class="clapat-button-next slider-button-next"></div>
+                                    <div class="clapat-button-prev slider-button-prev"></div>
+                                    <div class="clapat-pagination"></div>
+                                </div>
+                            </div>
+                            <hr class="destroy"><hr class="destroy"><hr>
+                        </div> 
+                    
+                    </div>
+                    
+                    <div id="project-nav" class="pinned-nav-caption auto-trigger move-title-onload" data-next-bgcolor="#b8b6a7">
+                        <div class="next-project-wrap">
+                            <div id="next-project-caption" class="text-align-center content-full-width">
+                                <div class="next-caption-wrapper">
+                                    <a class="next-ajax-link-project" data-type="page-transition" href="project02.html" data-firstline="Next" data-secondline="Project"></a>
+                                    <div class="next-caption">
+                                        <div class="next-hero-title caption-timeline has-shuffle-title" data-firstline="Keep" data-secondline="Scrolling"><span>Stena Air</span></div>
+                                        <div class="next-hero-subtitle caption-timeline secondary-font"><span>Keep Scrolling</span></div> 
+                                    </div>                            
+                                </div>                   
+                            </div>
+                            <div class="next-hero-progress"><span></span></div>
+                            <div class="next-project-image-wrapper">
+                                <div class="next-project-image next-project-image-effects">
+                                    <div class="next-project-image-bg" style="background-image:url(images/02hero.jpg)"></div>
+                                </div>            
+                            </div>
+                        </div>
+                    </div>      
+                            
+                </div>
+            </div>
+            
+            <footer class="clapat-footer hidden">        	
+                <div id="footer-container">
+                    <div id="backtotop" class="button-wrap left">
+                        <div class="icon-wrap parallax-wrap"><div class="button-icon parallax-element"><i class="fa-solid fa-angle-up"></i></div></div>
+                        <div class="button-text sticky left"><span data-hover="Back Top">Back To Top</span></div> 
+                    </div>
+                    <div class="footer-middle">
+                        <div class="copyright">2026 © <a class="link" target="_blank">Webaraza Marketing</a>. All rights reserved.</div>
+                    </div>
+                    <div class="socials-wrap">            	
+                        <div class="socials-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                        <div class="socials-text">Follow Us</div>
+                        <ul class="socials">
+                            <li><span class="parallax-wrap"><a class="parallax-element" href="https://www.tiktok.com/@webarazamarketing" target="_blank">Tk</a></span></li>
+                            <li><span class="parallax-wrap"><a class="parallax-element" href="https://www.facebook.com/search/top?q=webaraza%20marketing" target="_blank">Fb</a></span></li>
+                            <li><span class="parallax-wrap"><a class="parallax-element" href="https://www.instagram.com/webarazamarketing/">In</a></span></li>
+                        </ul>                
+                    </div>
+                </div>
+            </footer>
+        
+        </div>
+        
+        <div id="app"></div>            
+        
+    </div>    
+    </div>
+</main>
+    
+<div class="cd-cover-layer"></div>
+<div id="magic-cursor">
+    <div id="ball">
+        <div id="ball-drag-x"></div>
+        <div id="ball-drag-y"></div>
+        <div id="ball-loader"></div>
+    </div>
+</div>
+<div id="clone-image"><div class="hero-translate"></div></div>
+<div id="rotate-device"></div>
+
+<script src="js/jquery.min.js"></script>       
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/Flip.min.js"></script>    
+<script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/5.0.0/imagesloaded.pkgd.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/smooth-scrollbar/8.4.0/smooth-scrollbar.js'></script>    
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCpK1sWi3J3EbUOkF_K4-UHzi285HyFX5M&sensor=false"></script>
+<script src="js/clapat.js"></script>
+<script src="js/plugins.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/scripts.js"></script>
+
+<script>
+(function () {
+
+    var VIEWERS = [
+        { id: 'hoodies',     mainId: 'pv-hoodies-main',     descId: 'pv-hoodies-desc',     trackId: 'pv-hoodies-track'     },
+        { id: 'roundneck',   mainId: 'pv-roundneck-main',   descId: 'pv-roundneck-desc',   trackId: 'pv-roundneck-track'   },
+        { id: 'sweatshirts', mainId: 'pv-sweatshirts-main', descId: 'pv-sweatshirts-desc', trackId: 'pv-sweatshirts-track' },
+        { id: 'cat4',        mainId: 'pv-cat4-main',        descId: 'pv-cat4-desc',        trackId: 'pv-cat4-track'        },
+        { id: 'cat5',        mainId: 'pv-cat5-main',        descId: 'pv-cat5-desc',        trackId: 'pv-cat5-track'        },
+        { id: 'cat6',        mainId: 'pv-cat6-main',        descId: 'pv-cat6-desc',        trackId: 'pv-cat6-track'        },
+        { id: 'cat7',        mainId: 'pv-cat7-main',        descId: 'pv-cat7-desc',        trackId: 'pv-cat7-track'        },
+        { id: 'cat8',        mainId: 'pv-cat8-main',        descId: 'pv-cat8-desc',        trackId: 'pv-cat8-track'        },
+        { id: 'cat9',        mainId: 'pv-cat9-main',        descId: 'pv-cat9-desc',        trackId: 'pv-cat9-track'        },
+        { id: 'cat10',       mainId: 'pv-cat10-main',       descId: 'pv-cat10-desc',       trackId: 'pv-cat10-track'       },
+        { id: 'cat11',       mainId: 'pv-cat11-main',       descId: 'pv-cat11-desc',       trackId: 'pv-cat11-track'       },
+        { id: 'cat12',       mainId: 'pv-cat12-main',       descId: 'pv-cat12-desc',       trackId: 'pv-cat12-track'       }
+    ];
+
+    var THUMB_GAP = 8;
+    var state = {};
+    var initialized = false;  // ← guard against double-init
+
+    function getThumbsShown() {
+        var w = window.innerWidth;
+        if (w <= 540) return 3;
+        if (w <= 900) return 4;
+        return 5;
+    }
+
+    function initViewer(cfg) {
+    var mainImg  = document.getElementById(cfg.mainId);
+    var descEl   = document.getElementById(cfg.descId);
+    var track    = document.getElementById(cfg.trackId);
+    if (!mainImg || !descEl || !track) return;
+    var thumbs = Array.prototype.slice.call(track.querySelectorAll('.pv-thumb'));
+    var container = track.parentElement;
+    state[cfg.id] = { 
+        mainImg: mainImg, descEl: descEl, track: track, 
+        container: container, thumbs: thumbs, 
+        total: thumbs.length, active: 0, offset: 0, 
+        contW: container.offsetWidth 
+    };
+    thumbs.forEach(function (th, idx) {
+        th.addEventListener('click', function () { selectThumb(cfg.id, idx); });
+    });
+    
+    // Use ResizeObserver to render as soon as the container has real dimensions
+    if (window.ResizeObserver) {
+        var ro = new ResizeObserver(function(entries) {
+            for (var i = 0; i < entries.length; i++) {
+                var w = entries[i].contentRect.width;
+                if (w > 0) {
+                    state[cfg.id].contW = w;
+                    renderTrack(cfg.id);
+                    updateNavBtns(cfg.id);
+                    ro.disconnect(); // stop watching once we have a real width
+                }
+            }
+        });
+        ro.observe(container);
+    }
+    
+    renderTrack(cfg.id);
+    updateNavBtns(cfg.id);
+}
+
+    function selectThumb(id, idx) {
+        var s = state[id];
+        s.thumbs.forEach(function (th) { th.classList.remove('active'); });
+        s.thumbs[idx].classList.add('active');
+        s.active = idx;
+        s.mainImg.classList.add('fade');
+        setTimeout(function () {
+            s.mainImg.src = s.thumbs[idx].src;
+            s.mainImg.alt = s.thumbs[idx].alt;
+            s.descEl.textContent = s.thumbs[idx].dataset.desc || '';
+            s.mainImg.classList.remove('fade');
+        }, 220);
+        var shown = getThumbsShown();
+        if (idx < s.offset) { s.offset = idx; }
+        else if (idx >= s.offset + shown) { s.offset = idx - shown + 1; }
+        renderTrack(id);
+        updateNavBtns(id);
+    }
+
+    function renderTrack(id) {
+        var s = state[id];
+        var shown = getThumbsShown();
+        var contW = s.container.offsetWidth || s.contW || 200;
+        s.contW = contW;
+        var thumbW = (contW - THUMB_GAP * (shown - 1)) / shown;
+        s.thumbs.forEach(function (th) {
+            th.style.width = thumbW + 'px';
+            th.style.height = thumbW + 'px';
+            th.style.flex = '0 0 ' + thumbW + 'px';
+        });
+        s.track.style.transform = 'translateX(-' + (s.offset * (thumbW + THUMB_GAP)) + 'px)';
+    }
+
+    function updateNavBtns(id) {
+        var s = state[id];
+        var shown = getThumbsShown();
+        document.querySelectorAll('[data-pv="' + id + '"]').forEach(function (btn) {
+            if (btn.dataset.dir === 'prev') btn.disabled = (s.offset === 0);
+            if (btn.dataset.dir === 'next') btn.disabled = (s.offset + shown >= s.total);
+        });
+    }
+
+    document.querySelectorAll('.pv-thumb-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var id = btn.dataset.pv;
+            var s = state[id];
+            if (!s) return;
+            var shown = getThumbsShown();
+            var max = s.total - shown;
+            if (btn.dataset.dir === 'prev') { s.offset = Math.max(0, s.offset - 1); }
+            else { s.offset = Math.min(max, s.offset + 1); }
+            renderTrack(id);
+            updateNavBtns(id);
+        });
+    });
+
+    function remeasureAll() {
+        VIEWERS.forEach(function (cfg) {
+            if (!state[cfg.id]) return;
+            var w = state[cfg.id].container.offsetWidth;
+            if (w > 0) {
+                state[cfg.id].contW = w;
+                renderTrack(cfg.id);
+                updateNavBtns(cfg.id);
+            }
+        });
+    }
+
+    function initAll() {
+    // Re-bind nav buttons
+    document.querySelectorAll('.pv-thumb-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var id = btn.dataset.pv;
+            var s = state[id];
+            if (!s) return;
+            var shown = getThumbsShown();
+            var max = s.total - shown;
+            if (btn.dataset.dir === 'prev') { s.offset = Math.max(0, s.offset - 1); }
+            else { s.offset = Math.min(max, s.offset + 1); }
+            renderTrack(id);
+            updateNavBtns(id);
+        });
+    });
+
+    state = {};
+    VIEWERS.forEach(function (cfg) { initViewer(cfg); });
+
+    // Keep the RAF + timeout remeasures as a fallback
+    requestAnimationFrame(function () {
+        requestAnimationFrame(function () { remeasureAll(); });
+    });
+    [100, 300, 600, 1200, 2000].forEach(function (ms) { setTimeout(remeasureAll, ms); });
+}
+    window.addEventListener('resize', remeasureAll);
+
+    // ── Clapat AJAX transition hooks ──────────────────────────────────────────
+    // These fire when clapat finishes injecting the new page into the DOM.
+    // We need ALL of these because different versions/configs fire different ones.
+    ['clapat:pageReady', 'clapat:afterEnter', 'clapat:transitionEnd', 'clapat:contentLoaded'].forEach(function (evtName) {
+        document.addEventListener(evtName, function () {
+            // Only run if our viewers actually exist in the current DOM
+            if (document.getElementById('pv-hoodies-track')) {
+                initAll();
+            }
+        });
+    });
+
+    // Also hook into clapat's global callback if it exposes one
+    if (window.clapat && typeof window.clapat.onPageReady === 'function') {
+        var _orig = window.clapat.onPageReady;
+        window.clapat.onPageReady = function () {
+            _orig.apply(this, arguments);
+            if (document.getElementById('pv-hoodies-track')) { initAll(); }
+        };
+    }
+
+    // ── Standard direct load ──────────────────────────────────────────────────
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initAll);
+    } else {
+        initAll();
+    }
+
+})();
+</script>
+</body>
+</html>
